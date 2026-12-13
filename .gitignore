@@ -1,0 +1,8 @@
+library
+library.exe
+*.o
+bin/
+obj/
+.vscode/
+*.depend
+*.layout
